@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=bevice-width,initial-scale=1.0">
+    <title>Anxierror</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+<header>
+    <a class="logo" href="index.html">
+        Anxierror
+    </a>
+    <nav>
+        <ul>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="news.html">NEWS</a></li>
+            <li><a href="merch.html">MERCH</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="club.html" target="_blank">CLUB</a></li>
+        </ul>
+    </nav>
+</header>
+<main id="top">
+    <img src="img/contact.svg" alt="merch" width="30%">
+        <section class="contact">
+            <h1>メールでのお問い合わせ</h1>
+            <ul>
+                <li>回答には数日頂く場合があります。</li>
+                <li>頂いたメールは全て拝見しますが、ご質問の内容によってはお答えできない場合もございますのでご了承ください。</li>
+                <li>当サイトでは、お客様からお預かりする個人情報について、プライバシーポリシーに基づき、個人情報の保護、管理を徹底しております。</li>
+                <li>お問い合わせされる方は、お客様の情報がどのように取り扱われるのかを十分理解していただくために、<a href="privacypolicy.html">プライバシーポリシー</a>を必ずお読み頂き、同意の上でお問い合わせください。</li>
+            </ul>
+            <form action="program.php" method="post">
+                <dl>
+                    <dt><label for="your-name">お名前（空白無し）</label></dt>
+                    <dd><input type="text" id="your-name" required></dd>
+                    <dt><label for="mail">メールアドレス（半角）</label></dt>
+                    <dd><input type="email" id="mail" required></dd>
+                    <dt><label for="contact">お問い合わせ内容</label></dt>
+                    <dd><textarea name="comment" cols="20" rows="5" id="contact"></textarea></dd>
+                </dl>
+                <p class="submit"><input type="submit" name="submit" value="送信する"></p>
+            </form>
+        </section>
+</main>
+<footer>
+    <section class="link">
+        <a href="https://youtube.com/@anxierror?si=_bcefduYTmwL1T9_" target="_blank">
+            <img src="img/yt_icon_white_digital.svg" alt="youtube" width="2%">
+        </a>
+        <a href="https://x.com/anxierror567?s=11&t=QPAIBZM32VaV80Qs7MPUOA" target="_blank">
+            <img src="img/Xlogo.svg" alt="x" width="2%">
+        </a>
+        <a href="https://www.instagram.com/anxierror?psln=amdtbHE1ZndwaDU%3D&utm_source=qr" target="_blank">
+            <img src="img/Instagram_Glyph_White.svg" alt="instagram" width="2%">
+        </a>
+        <a href="https://www.tiktok.com/@anxierror_official?is_from_webapp=1&sender_device=pc" target="_blank">
+            <img src="img/tiktok.svg" alt="tiktok" width="2%">
+        </a>
+    </section>
+    <div class="url">
+        <ul>
+            <li><a href="privacypolicy.html">プライバシーポリシー</a></li>
+        </ul>
+    </div>
+    <p><small>&copy; 2026 Anxierror</small></p>
+    <a class="top" href="#top">
+        トップへ
+    </a>
+</footer>
+</body>
+</html>

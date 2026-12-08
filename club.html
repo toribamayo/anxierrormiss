@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=bevice-width,initial-scale=1.0">
+  <title>CLUB BLUE MEADOW</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { font-family: sans-serif; padding: 40px; }
+    #secret-area { display: none; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+    <!-- ログイン画面 -->
+     <div class="login">
+        <img src="img/club.jpg" alt="club blue meadow" width="100%">
+    <div id="login-area">
+        <h2>会員IDを入力してください</h2>
+        <input type="password" id="password-input" placeholder="会員ID">
+        <button onclick="login()">Login</button>
+        <p id="error-message" class="error"></p>
+    </div>
+    </div>
+    <script>
+        // ▼ ここに正解のパスワードをカンマ（,）区切りで並べます
+        const PASSWORDS = ["25D01", "25D02", "25D03","25D04", "25D05", "25D06","25D07", "25D08", "25D09","25D10",
+                            "25D11", "25D12", "25D13","25D14", "25D15", "25D16","25D17", "25D18", "25D19","25D20",
+                            "25D21", "25D22", "25D23","25D24", "25D25", "25D26","25D27"];
+
+        function login() {
+        const input = document.getElementById("password-input").value;
+        const error = document.getElementById("error-message");
+
+        // 入力された文字が PASSWORDS の中に含まれているかチェック
+        if (PASSWORDS.includes(input)) {
+                // 正解だったら secret.html に移動する
+                window.location.href = "club_blue_meadow.html";
+            } else {
+                error.textContent = "パスワードが違います";
+            }
+        }
+    </script>
+</body>
+</html>
